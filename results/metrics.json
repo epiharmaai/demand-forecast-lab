@@ -1,0 +1,58 @@
+{
+  "stationary_lift": {
+    "nominal_coverage": 0.9,
+    "calibration_radius": 16.90082418541988,
+    "overall": {
+      "days": 140,
+      "baseline_mae": 14.964285714285714,
+      "model_mae": 9.157020412743064,
+      "model_bias": -4.521405564152893,
+      "interval_coverage": 0.8714285714285714,
+      "average_interval_width": 33.80164837083976
+    },
+    "promotion": {
+      "days": 18,
+      "baseline_mae": 28.555555555555557,
+      "model_mae": 12.030057029664599,
+      "model_bias": -10.879333843085188,
+      "interval_coverage": 0.7777777777777778,
+      "average_interval_width": 33.80164837083976
+    },
+    "regular": {
+      "days": 122,
+      "baseline_mae": 12.959016393442623,
+      "model_mae": 8.733129764344804,
+      "model_bias": -3.583350572179276,
+      "interval_coverage": 0.8852459016393442,
+      "average_interval_width": 33.80164837083976
+    }
+  },
+  "weaker_promo_lift": {
+    "nominal_coverage": 0.9,
+    "calibration_radius": 16.90082418541988,
+    "overall": {
+      "days": 140,
+      "baseline_mae": 11.342857142857143,
+      "model_mae": 9.517257906519022,
+      "model_bias": -3.185046426765225,
+      "interval_coverage": 0.8642857142857143,
+      "average_interval_width": 33.80164837083976
+    },
+    "promotion": {
+      "days": 18,
+      "baseline_mae": 12.88888888888889,
+      "model_mae": 12.552636442119045,
+      "model_bias": 8.73796846656076,
+      "interval_coverage": 0.7777777777777778,
+      "average_interval_width": 33.80164837083976
+    },
+    "regular": {
+      "days": 122,
+      "baseline_mae": 11.114754098360656,
+      "model_mae": 9.069415171758362,
+      "model_bias": -4.944179771682173,
+      "interval_coverage": 0.8770491803278688,
+      "average_interval_width": 33.80164837083976
+    }
+  }
+}
